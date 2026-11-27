@@ -1,0 +1,6 @@
+{
+  "name": "OptiCavity AI",
+  "description": "OptiCavity AI — Laser Resonator & Gaussian Beam Diagnostic Lab with live optical bench simulation, g1-g2 stability diagram, exact TEM00 telemetry, and Gemini AI optics examiner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
